@@ -1,8 +1,5 @@
 # MiniShop — PHPLab03 (Instruction)
 
-Ứng dụng mẫu cho bài Lab03: **PDO + CRUD + Prepared Statements** (Bài 8) và
-**Authentication, Authorization & File Upload** (Bài 9).
-
 ## Chạy bằng XAMPP (khuyên dùng)
 
 1. Copy cả thư mục `minishop/` vào `C:\xampp\htdocs\` (Windows) hoặc `/Applications/XAMPP/htdocs/` (macOS).
