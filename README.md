@@ -1,44 +1,78 @@
-\# PHPLab03 – CRUD PDO and Auth
+# PHPLab03 – CRUD PDO and Auth
 
+## Cấu trúc dự án
 
+```text
+PHPLab03/
+│
+├── minishop/    # Phần 1A: MiniShop – chạy và kiểm thử bài mẫu
+│
+└── foundit/     # Phần 1B: FoundIt – Campus Lost & Found
+                 # PHP thuần + PDO
+```
 
-\## Cấu trúc
+## 🛠️ Yêu cầu môi trường
 
-\- `minishop/` – Phần 1A: chạy và kiểm thử MiniShop mẫu
+- XAMPP (Apache, PHP 8.x).
+- MariaDB/MySQL.
+- phpMyAdmin.
+- Visual Studio Code (khuyến nghị).
 
-\- `foundit/` – Phần 1B: FoundIt – Campus Lost \& Found (PHP thuần + PDO)
+## Hướng dẫn chạy MiniShop (Phần 1A)
 
+**Bước 1:** Sao chép thư mục `minishop` vào thư mục `htdocs` của XAMPP.
 
+**Bước 2:** Mở phpMyAdmin và import file:
 
-\## Yêu cầu
+```text
+minishop/database/schema.sql
+```
 
-XAMPP (Apache, PHP 8.x, MariaDB/MySQL), phpMyAdmin.
+**Bước 3:** Sao chép file cấu hình mẫu:
 
+```text
+config.example.php → config.php
+```
 
+Chỉnh sửa thông tin kết nối database trong `config.php` nếu cần.
 
-\## Cách chạy MiniShop (1A)
+**Bước 4:** Mở trình duyệt và truy cập:
 
-1\. Chép thư mục `minishop` vào `htdocs`.
+[http://localhost/minishop/](http://localhost/minishop/)
 
-2\. Import `minishop/database/schema.sql` trong phpMyAdmin.
+## Hướng dẫn chạy FoundIt (Phần 1B)
 
-3\. Copy `config.example.php` thành `config.php`, sửa thông tin DB nếu cần.
+**Bước 1:** Sao chép thư mục `foundit` vào thư mục `htdocs` của XAMPP.
 
-4\. Mở http://localhost/minishop/
+**Bước 2:** Mở phpMyAdmin và import file:
 
+```text
+foundit/database/schema.sql
+```
 
+File SQL sẽ tạo database `foundit`, 3 tài khoản người dùng và 12 tin đăng mẫu.
 
-\## Cách chạy FoundIt (1B)
+**Bước 3:** Sao chép file môi trường mẫu:
 
-1\. Chép thư mục `foundit` vào `htdocs`.
+```text
+.env.example → .env
+```
 
-2\. Import `foundit/database/schema.sql` (tạo database `foundit`, 3 user, 12 tin mẫu).
+Điền thông tin kết nối database của máy bạn vào `.env`:
 
-3\. Copy `.env.example` thành `.env`, điền DB\_USER / DB\_PASS của máy bạn.
+```env
+DB_USER=root
+DB_PASS=
+```
 
-&#x20;  Mặc định XAMPP: root, mật khẩu rỗng – không cần `.env` vẫn chạy được.
+**Lưu ý:** Với cấu hình XAMPP mặc định, tài khoản MySQL là `root` và mật khẩu để trống. Vì vậy, bạn có thể không cần tạo file `.env` nếu ứng dụng đã hỗ trợ cấu hình mặc định này.
 
-4\. Mở http://localhost/foundit/
+**Bước 4:** Mở trình duyệt và truy cập:
 
+[http://localhost/foundit/](http://localhost/foundit/)
 
+## Ghi chú
 
+- MiniShop và FoundIt là hai ứng dụng độc lập.
+- Cần import database tương ứng trước khi chạy từng ứng dụng.
+- Sử dụng `config.example.php` và `.env.example` làm file cấu hình mẫu.
