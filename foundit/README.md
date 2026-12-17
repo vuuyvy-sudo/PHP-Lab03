@@ -6,8 +6,6 @@ chi tiết tin; muốn đăng tin phải có tài khoản; người đăng quả
 
 PHP thuần + PDO (MySQL/MariaDB), không framework, không ORM.
 
-Hướng dẫn chạy chi tiết (MiniShop 1A + FoundIt) và cách làm Test Data Matrix T01–T16: xem `HUONG_DAN_CHAY_VA_KIEM_THU.md`.
-
 ## Chạy bằng XAMPP (khuyên dùng)
 
 1. Copy thư mục `foundit/` vào `C:\xampp\htdocs\` (Windows) hoặc `/Applications/XAMPP/htdocs/` (macOS).
