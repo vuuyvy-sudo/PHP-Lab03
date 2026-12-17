@@ -8,7 +8,6 @@ PHPLab03/
 ├── minishop/    # Phần 1A: MiniShop – chạy và kiểm thử bài mẫu
 │
 └── foundit/     # Phần 1B: FoundIt – Campus Lost & Found
-                 # PHP thuần + PDO
 ```
 
 ## 🛠️ Yêu cầu môi trường
