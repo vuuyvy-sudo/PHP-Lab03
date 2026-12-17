@@ -1,0 +1,6 @@
+# Không tải các file ẩn (.env, .env.example, .gitignore, .git/...)
+<FilesMatch "^\.">
+    Require all denied
+</FilesMatch>
+RedirectMatch 404 /\.git
+Options -Indexes

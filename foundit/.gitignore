@@ -1,0 +1,9 @@
+# Thông tin kết nối DB (có mật khẩu) — chỉ đẩy .env.example
+.env
+
+# Ảnh người dùng upload
+uploads/items/*
+uploads/avatars/*
+!uploads/items/.gitkeep
+!uploads/items/seed_*.jpg
+!uploads/avatars/.gitkeep
