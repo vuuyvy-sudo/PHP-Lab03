@@ -41,10 +41,6 @@ Mật khẩu của các tài khoản mẫu không ghi trong source code: xem fil
 | `photo-*.jpg` | Ảnh chụp thật, hợp lệ (< 2 MB) — đăng/sửa tin |
 | `big-photo-over-2mb.jpg` | Ảnh thật ~2,4 MB → bị từ chối vì quá 2 MB |
 
-`shell.jpg` (mã PHP đổi đuôi) không đi kèm vì phần mềm diệt virus hay chặn: tự tạo bằng Notepad theo file hướng dẫn.
-
-Ảnh mẫu là ảnh chụp thật lấy từ Wikimedia Commons (giấy phép tự do).
-
 ## Cấu trúc
 
 ```
