@@ -4,8 +4,6 @@ Trang web để sinh viên đăng tin **nhặt được đồ** trong khuôn vi�
 chi tiết tin; muốn đăng tin phải có tài khoản; người đăng quản lý tin của mình (sửa, xoá, đánh dấu
 **đã trả lại**); Phòng Công tác Sinh viên (admin) quản lý mọi tin và đổi vai trò người dùng.
 
-PHP thuần + PDO (MySQL/MariaDB), không framework, không ORM.
-
 ## Chạy bằng XAMPP (khuyên dùng)
 
 1. Copy thư mục `foundit/` vào `C:\xampp\htdocs\` (Windows) hoặc `/Applications/XAMPP/htdocs/` (macOS).
